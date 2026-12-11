@@ -3,6 +3,8 @@
 # ☕ Coffee Shop Sales Intelligence
 **Retail analytics · Interactive dashboards · Business intelligence**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
@@ -48,4 +50,4 @@ The dashboard uses embedded historical data and a fixed conversion rate, not a l
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
