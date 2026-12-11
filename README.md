@@ -7,7 +7,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 
-[Dashboard source](index.html) · [Raw HTML](https://raw.githubusercontent.com/tandaleshubham21/Coffee-Day-Shop-Dashboard-/main/index.html)
+[Live dashboard](https://tandaleshubham21.github.io/Coffee-Day-Shop-Dashboard-/) · [Dashboard source](index.html) · [Raw HTML](https://raw.githubusercontent.com/tandaleshubham21/Coffee-Day-Shop-Dashboard-/main/index.html)
 
 </div>
 
@@ -39,12 +39,12 @@ Filter by month, store location and product category. Reset restores the overall
 2. Open [index.html](index.html) in a browser.
 3. Use the filters to explore the charts.
 
-An internet connection is required for the Chart.js CDN. No backend or Python installation is required. A live GitHub Pages deployment has not been verified.
+An internet connection is required for the Chart.js CDN. No backend or Python installation is required. [GitHub Pages deployment](https://github.com/tandaleshubham21/Coffee-Day-Shop-Dashboard-/actions/runs/48741583445) reported success on December 11, 2026; the live page itself has not been independently tested.
 
 ## Data & limitations
 The dashboard uses embedded historical data and a fixed conversion rate, not a live sales feed. The original dataset and provenance are not separately documented here. Business findings should be checked against source data before making operational decisions.
 
-**Next steps:** add a screenshot, document the data source, validate KPI calculations, and publish a live demo.
+**Next steps:** add a screenshot, document the data source, validate KPI calculations, and test the deployed dashboard in a browser.
 
 ---
 
